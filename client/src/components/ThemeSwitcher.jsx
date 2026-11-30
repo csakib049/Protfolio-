@@ -52,7 +52,7 @@ export default function ThemeSwitcher() {
     <div ref={ref} className="relative">
       <button
         onClick={() => setOpen(!open)}
-        className="p-2 rounded-full glass text-muted hover:text-primary hover:bg-glass/10 transition-all"
+        className="grid h-11 w-11 place-items-center rounded-full glass text-muted hover:text-primary hover:bg-glass/10 transition-all"
         title="Switch theme"
       >
         <Palette size={18} />

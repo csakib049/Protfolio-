@@ -56,7 +56,7 @@ export default function Navbar() {
           </span>
         </button>
 
-        <div className="hidden md:flex items-center gap-5 lg:gap-7 pl-5 border-l border-white/10 navbar-links">
+        <div className="hidden lg:flex items-center gap-5 lg:gap-7 pl-5 border-l border-white/10 navbar-links">
           {navLinks.map((link) => {
             const active = activeSection === link.toLowerCase();
             return (
@@ -74,7 +74,7 @@ export default function Navbar() {
           })}
         </div>
 
-        <div className="hidden md:flex items-center gap-3 ml-auto pl-4 border-l border-white/10">
+        <div className="hidden lg:flex items-center gap-3 ml-auto pl-4 border-l border-white/10">
           {socialLinks.map(({ label, href, Icon }) => (
             <a
               key={label}
@@ -93,7 +93,7 @@ export default function Navbar() {
         </div>
 
         <button
-          className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl border border-white/10 bg-white/[0.04] text-main hover:border-primary/30 hover:text-primary transition-colors"
+          className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-white/10 bg-white/[0.04] text-main hover:border-primary/30 hover:text-primary transition-colors ml-auto"
           onClick={() => setOpen(!open)}
           aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={open}
@@ -109,7 +109,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
-            className="md:hidden mx-4 mb-3 rounded-2xl border border-white/10 bg-[#080808]/95 p-2 shadow-2xl shadow-black/40 backdrop-blur-xl"
+            className="lg:hidden mx-4 mb-3 rounded-2xl border border-white/10 bg-[#080808]/95 p-2 shadow-2xl shadow-black/40 backdrop-blur-xl"
           >
             <div className="grid grid-cols-2 gap-1">
               {navLinks.map((link) => {

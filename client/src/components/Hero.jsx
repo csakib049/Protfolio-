@@ -28,8 +28,8 @@ function scrollTo(id) {
 
 export default function Hero() {
   return (
-    <section className="relative z-10 min-h-[calc(100svh-7.5rem)] flex items-center px-6 py-12 lg:py-16">
-      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-12 lg:grid-cols-[0.95fr_1.05fr] xl:gap-16">
+    <section className="relative z-10 min-h-[calc(100svh-7.5rem)] flex items-center px-5 sm:px-6 py-10 sm:py-12 lg:py-16">
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-8 sm:gap-12 lg:grid-cols-[0.95fr_1.05fr] xl:gap-16">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
@@ -41,7 +41,7 @@ export default function Hero() {
             PERSONAL PORTFOLIO <span className="text-primary">·</span> {new Date().getFullYear()}
           </div>
 
-          <h1 className="mt-7 text-5xl font-bold leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl xl:text-8xl">
+          <h1 className="mt-6 sm:mt-7 text-[clamp(2.75rem,12vw,4rem)] font-bold leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl xl:text-8xl">
             <span className="block text-primary glow-text">Hi,</span>
             <span className="mt-2 block text-primary glow-text">I’m Sakib</span>
           </h1>
@@ -52,7 +52,7 @@ export default function Hero() {
             <span className="text-main">Full Stack Developer</span>
           </p>
 
-          <p className="mt-4 max-w-xl text-sm leading-7 text-main/80 sm:text-base">
+          <p className="mt-4 max-w-xl text-base leading-7 text-main/80">
             I build scalable web applications, design robust APIs, and explore AI-powered solutions that solve real-world problems.
           </p>
 
@@ -89,7 +89,7 @@ export default function Hero() {
             <span className="w-10" aria-hidden="true" />
           </div>
 
-          <div className="overflow-x-auto px-4 py-5 sm:px-6 sm:py-7">
+          <div className="overflow-x-auto overscroll-x-contain px-3 py-4 sm:px-6 sm:py-7">
             <pre className="hero-code-content"><code>
               {codeLines.map((line, index) => (
                 <span className="hero-code-line" key={index}>

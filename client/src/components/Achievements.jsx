@@ -48,13 +48,13 @@ export default function Achievements() {
 
   return (
     <>
-    <section id="achievements" className="py-24 relative theme-grid-background" ref={ref}>
+    <section id="achievements" className="py-16 sm:py-20 lg:py-24 relative theme-grid-background" ref={ref}>
       <div className="absolute -top-40 -left-40 w-96 h-96 bg-primary/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute -bottom-40 right-1/3 w-80 h-80 bg-primary/5 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6">
-        <div className="text-center mb-16 reveal">
-          <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none">
+        <div className="text-center mb-10 sm:mb-16 reveal">
+          <h2 className="text-[clamp(2rem,9vw,3rem)] sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none">
             <DecryptedText
               text="ACHIEVEMENTS"
               animateOn="view"
@@ -84,7 +84,7 @@ export default function Achievements() {
                   const imgs = item.images || (item.image ? [item.image] : []);
 const fullUrls = imgs.map(localAsset);
                   return imgs.length === 1 ? (
-                    <div className="relative rounded-xl overflow-hidden border border-glass/10 h-64 md:h-full bg-glass/5 cursor-pointer group"
+                    <div className="relative rounded-xl overflow-hidden border border-glass/10 h-56 sm:h-64 md:h-full bg-glass/5 cursor-pointer group"
                       onClick={() => setLightbox({ images: fullUrls, initialIndex: 0 })}
                     >
                       <img

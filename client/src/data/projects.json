@@ -5,10 +5,32 @@
     "description": "Find open-source GitHub repositories and issues that match your skill level. Browse and filter projects, explore files and issues, and bookmark repositories after signing in with GitHub.",
     "image": "/contribscout-cover.webp",
     "video": "/contribscout-launch.mp4",
+    "media": [
+      {
+        "type": "video",
+        "src": "/contribscout-launch.mp4",
+        "poster": "/contribscout-cover.webp"
+      },
+      {
+        "type": "image",
+        "src": "/contribscout-explore.png"
+      },
+      {
+        "type": "image",
+        "src": "/contribscout-repository.png"
+      }
+    ],
     "tags": [
-      "Open Source",
-      "GitHub",
-      "Issue Discovery"
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "GitHub OAuth",
+      "REST APIs",
+      "Vitest",
+      "Render"
     ],
     "github": "https://github.com/csakib049/ContribScout",
     "live": "https://contribscout-frontend.onrender.com/",

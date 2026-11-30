@@ -26,9 +26,9 @@ export default function Experience() {
   if (!experiences.length) return null;
 
   return (
-    <section id="experience" className="py-24 relative" ref={ref}>
+    <section id="experience" className="py-16 sm:py-20 lg:py-24 relative" ref={ref}>
       <div className="max-w-4xl mx-auto px-6">
-        <div className="text-center mb-16 reveal">
+        <div className="text-center mb-10 sm:mb-16 reveal">
           <span className="text-primary text-sm font-medium uppercase tracking-widest">Experience</span>
           <h2 className="text-3xl md:text-4xl font-bold mt-3">
             Where I've <span className="text-primary">Worked</span>
@@ -48,7 +48,7 @@ export default function Experience() {
                 )}
               </div>
 
-              <div className="glass rounded-2xl p-6 flex-1">
+              <div className="glass rounded-2xl p-4 sm:p-6 flex-1 min-w-0">
                 <span className="text-xs text-primary font-mono">{exp.period}</span>
                 <h3 className="text-xl font-semibold mt-1">{exp.role}</h3>
                 <p className="text-sm text-muted mt-0.5">{exp.company}</p>

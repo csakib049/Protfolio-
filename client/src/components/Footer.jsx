@@ -38,10 +38,10 @@ export default function Footer() {
       <img
         src="/digitalSignature_icon.webp"
         alt="Signature"
-        className="fixed bottom-6 left-6 z-40 h-36 w-auto opacity-60 hover:opacity-100 transition-all duration-300 hidden sm:block"
+        className="fixed bottom-6 left-6 z-40 h-36 w-auto opacity-60 hover:opacity-100 transition-all duration-300 hidden lg:block"
       />
       <footer className="border-t border-glass/5 py-8">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between pr-20">
+        <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between pr-6 md:pr-20">
           <span className="hidden md:inline" />
 
           <p

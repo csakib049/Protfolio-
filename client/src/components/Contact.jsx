@@ -38,7 +38,7 @@ export default function Contact() {
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
   return (
-    <section id="contact" className="py-24 relative bg-dark" ref={ref}>
+    <section id="contact" className="py-16 sm:py-20 lg:py-24 relative bg-dark" ref={ref}>
       <img
         src="/bottom_background.webp"
         alt=""
@@ -49,10 +49,10 @@ export default function Contact() {
       <div className="absolute -top-40 -left-40 w-96 h-96 bg-primary/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute -bottom-40 right-1/3 w-80 h-80 bg-primary/5 rounded-full blur-[100px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid lg:grid-cols-[3fr_3fr_4fr] gap-8 items-start">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 relative z-10">
+        <div className="grid lg:grid-cols-[3fr_3fr_4fr] gap-6 lg:gap-8 items-start">
           {/* ===== Column 1 — Let's Work Together! ===== */}
-          <div className="reveal space-y-6 order-1">
+          <div className="reveal space-y-5 sm:space-y-6 order-1">
             <h2 className="text-3xl sm:text-4xl font-bold leading-tight">
               Let&apos;s Work <span className="text-primary">Together!</span>
             </h2>
@@ -141,7 +141,7 @@ export default function Contact() {
           </div>
 
           {/* ===== Column 2 — Send me a message ===== */}
-          <div className="reveal space-y-6 order-3 lg:order-2">
+          <div className="reveal space-y-5 sm:space-y-6 order-2 lg:order-2">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold leading-tight">
                 Send me a <span className="text-primary">message</span>
@@ -151,7 +151,7 @@ export default function Contact() {
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="glass rounded-2xl p-6 space-y-5">
+            <form onSubmit={handleSubmit} className="glass rounded-2xl p-4 sm:p-6 space-y-5">
               <div>
                 <label className="text-xs text-muted font-medium mb-1.5 block">Your Name</label>
                 <input
@@ -161,7 +161,7 @@ export default function Contact() {
                   value={form.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:scale-[1.02] transition-all duration-300 text-sm"
+                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-colors duration-200 text-base sm:text-sm"
                 />
               </div>
               <div>
@@ -173,7 +173,7 @@ export default function Contact() {
                   value={form.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:scale-[1.02] transition-all duration-300 text-sm"
+                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-colors duration-200 text-base sm:text-sm"
                 />
               </div>
               <div>
@@ -184,7 +184,7 @@ export default function Contact() {
                   placeholder="Project Collaboration"
                   value={form.subject}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:scale-[1.02] transition-all duration-300 text-sm"
+                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-colors duration-200 text-base sm:text-sm"
                 />
               </div>
               <div>
@@ -196,7 +196,7 @@ export default function Contact() {
                   value={form.message}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:scale-[1.02] transition-all duration-300 text-sm resize-none"
+                  className="w-full px-4 py-3 rounded-xl bg-glass/5 border border-glass/10 text-main placeholder-muted/50 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-colors duration-200 text-base sm:text-sm resize-y"
                 />
               </div>
 
@@ -215,12 +215,12 @@ export default function Contact() {
           </div>
 
           {/* ===== Column 3 — Photo ===== */}
-          <div className="reveal order-2 lg:order-3">
+          <div className="reveal order-3 lg:order-3">
             <div className="glass rounded-2xl overflow-hidden h-full">
               <img
                 src="/panjabi.webp"
                 alt="Contact"
-                className="w-full h-72 sm:h-96 lg:h-full lg:min-h-[600px] object-cover"
+                className="w-full h-64 sm:h-96 lg:h-full lg:min-h-[600px] object-cover"
               />
             </div>
           </div>

@@ -158,7 +158,7 @@ export default function GitHubActivity() {
         <div className="mb-8 reveal">
           <div className="flex items-center gap-3">
             <span className="text-primary font-bold text-xl leading-none font-mono">&gt;_</span>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-none">
+            <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-none">
               <DecryptedText
                 text="GITHUB ACTIVITY"
                 animateOn="view"
@@ -206,7 +206,7 @@ export default function GitHubActivity() {
                         <button
                           key={opt.value}
                           onClick={() => setSelectedYear(opt.value)}
-                          className={`px-2 py-1 text-[10px] rounded-md font-medium transition-all ${
+                          className={`min-h-9 px-2 py-1 text-[10px] rounded-md font-medium transition-all ${
                             selectedYear === opt.value
                               ? 'bg-primary/20 text-primary'
                               : 'text-muted hover:text-white hover:bg-white/5'
@@ -228,7 +228,7 @@ export default function GitHubActivity() {
                     </span>
                   </div>
                 </div>
-                <div className="overflow-x-auto pb-2">
+                <div className="overflow-x-auto overscroll-x-contain pb-2">
                   <svg width={graphWidth} height={graphHeight} className="min-w-[600px] sm:min-w-0">
                     {monthLabels.map((m, i) => (
                       <text key={i} x={m.x + 40} y={10} fontSize="9" fill="rgb(var(--color-text-muted-rgb) / 0.7)" className="select-none">
