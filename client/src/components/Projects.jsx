@@ -5,37 +5,15 @@ import projects from '@/data/projects.json';
 import { localAsset } from '@/data/assets';
 
 function ProjectVideo({ src, poster, title }) {
-  const videoRef = useRef(null);
-  const [isNearViewport, setIsNearViewport] = useState(false);
-
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return;
-    if (!('IntersectionObserver' in window)) {
-      setIsNearViewport(true);
-      return;
-    }
-
-    const observer = new IntersectionObserver(([entry]) => {
-      setIsNearViewport(entry.isIntersecting);
-      if (!entry.isIntersecting) video.pause();
-    }, { rootMargin: '120px' });
-    observer.observe(video);
-    return () => observer.disconnect();
-  }, []);
-
   return (
     <video
-      ref={videoRef}
       src={localAsset(src)}
       poster={localAsset(poster)}
       className="project-media-content"
-      muted
-      loop
       playsInline
-      autoPlay={isNearViewport}
+      controls
       preload="none"
-      aria-label={`${title} project video preview`}
+      aria-label={`${title} project video. Use the player controls to play or resume.`}
     />
   );
 }
@@ -99,12 +77,12 @@ function ProjectGallery({ project, onImageClick }) {
             <button
               type="button"
               className="project-media-open"
-              onClick={() => onImageClick({ src: item.src, alt: `${project.title} screenshot ${index + 1}` })}
-              aria-label={`Open ${project.title} screenshot ${index + 1} full size`}
+              onClick={() => onImageClick({ src: item.src, alt: item.alt || `${project.title} screenshot ${index + 1}` })}
+              aria-label={`Open ${item.alt || `${project.title} screenshot ${index + 1}`} full size`}
             >
               <img
                 src={localAsset(item.src)}
-                alt={`${project.title} screenshot ${index + 1}`}
+                alt={item.alt || `${project.title} screenshot ${index + 1}`}
                 className="project-media-content"
                 loading="lazy"
                 decoding="async"
@@ -166,7 +144,7 @@ export default function Projects() {
             return (
               <article
                 key={project._id}
-                className="reveal grid min-w-0 overflow-hidden rounded-2xl border border-glass/10 bg-black/35 shadow-[0_18px_60px_rgba(0,0,0,0.25)] lg:grid-cols-[65fr_35fr]"
+                className={`project-card project-card-${project._id} reveal grid min-w-0 overflow-hidden rounded-2xl border border-glass/10 bg-black/35 shadow-[0_18px_60px_rgba(0,0,0,0.25)] lg:grid-cols-[65fr_35fr]`}
               >
                 <ProjectGallery project={project} onImageClick={setActiveImage} />
 
@@ -176,11 +154,27 @@ export default function Projects() {
                   </p>
                   <h3 className="text-2xl font-bold leading-tight text-main sm:text-3xl">{project.title}</h3>
                   {project.description && (
-                    <p className="mt-4 text-base leading-7 text-muted">{project.description}</p>
+                    <p className="mt-3 text-sm leading-6 text-muted">{project.description}</p>
+                  )}
+
+                  {project.highlights?.length > 0 && (
+                    <div className="mt-4">
+                      <p className="mb-2 font-mono text-[0.62rem] uppercase tracking-[0.2em] text-muted/70">
+                        Key features
+                      </p>
+                      <ul className="space-y-1.5 text-sm leading-5 text-muted">
+                        {project.highlights.map((feature) => (
+                          <li key={feature} className="flex items-start gap-2">
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden="true" />
+                            <span>{feature}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   )}
 
                   {tags.length > 0 && (
-                    <div className="mt-6">
+                    <div className="mt-4">
                       <p className="mb-2 font-mono text-[0.62rem] uppercase tracking-[0.2em] text-muted/70">
                         Stack &amp; topics
                       </p>
@@ -194,7 +188,7 @@ export default function Projects() {
                     </div>
                   )}
 
-                  <div className="mt-7 flex flex-wrap gap-3">
+                  <div className="mt-5 flex flex-wrap gap-3">
                     {project.github && (
                       <a
                         href={project.github}

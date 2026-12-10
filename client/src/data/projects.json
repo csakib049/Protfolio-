@@ -2,7 +2,7 @@
   {
     "_id": "contribscout",
     "title": "ContribScout",
-    "description": "Find open-source GitHub repositories and issues that match your skill level. Browse and filter projects, explore files and issues, and bookmark repositories after signing in with GitHub.",
+    "description": "Find open-source repositories and issues that fit your skill level, explore their code, and save projects to revisit.",
     "image": "/contribscout-cover.webp",
     "video": "/contribscout-launch.mp4",
     "media": [
@@ -32,38 +32,146 @@
       "Vitest",
       "Render"
     ],
+    "highlights": [
+      "Search repositories by name, description, or language",
+      "Filter repositories by level; see difficulty ratings for issues",
+      "Explore open issues and live repository file trees",
+      "Bookmark repositories with GitHub sign-in",
+      "Discover and quality-check new repositories"
+    ],
     "github": "https://github.com/csakib049/ContribScout",
     "live": "https://contribscout-frontend.onrender.com/",
     "order": 0
   },
   {
+    "_id": "stingclaw",
+    "title": "StingClaw",
+    "description": "AI agents that run on your computer. Create named agents, chat from a local web interface or Telegram, and review proposed changes before they reach your files.",
+    "image": "/stingclaw-launch-poster.webp",
+    "video": "/stingclaw-launch-720p.mp4",
+    "media": [
+      {
+        "type": "video",
+        "src": "/stingclaw-launch-720p.mp4",
+        "poster": "/stingclaw-launch-poster.webp"
+      },
+      {
+        "type": "image",
+        "src": "/stingclaw-interface.png"
+      },
+      {
+        "type": "image",
+        "src": "/stingclaw-overview.jpg",
+        "alt": "StingClaw AI agents running locally with changes reviewed before they reach your files"
+      }
+    ],
+    "tags": [
+      "Bun",
+      "TypeScript",
+      "SQLite",
+      "OpenRouter",
+      "Telegram",
+      "Firecrawl",
+      "Windows DPAPI"
+    ],
+    "highlights": [
+      "Ask, Plan, and Agent workflows",
+      "Review proposed file and shell changes before applying",
+      "Run tasks from the web app, terminal, or Telegram",
+      "Agent-specific memory and scheduled jobs",
+      "Configurable models, permissions, and API key fallback"
+    ],
+    "github": "https://github.com/csakib049/StingClaw",
+    "live": "https://stingclaw.onrender.com/",
+    "order": 1
+  },
+  {
+    "_id": "careerlens",
+    "title": "CareerLens",
+    "description": "Discover internships, junior and entry-level tech jobs in one place. Search listings from Remotive and Arbeitnow, then narrow them down by skills, experience, location, and remote eligibility.",
+    "image": "/careerlens-cover.png",
+    "media": [
+      {
+        "type": "image",
+        "src": "/careerlens-cover.png",
+        "alt": "CareerLens platform cover: discover your next career"
+      },
+      {
+        "type": "image",
+        "src": "/careerlens-home.png",
+        "alt": "CareerLens home page with job search and latest opportunities"
+      },
+      {
+        "type": "image",
+        "src": "/careerlens-jobs.png",
+        "alt": "CareerLens job search results with experience, remote, job type, and location filters"
+      }
+    ],
+    "tags": [
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Vitest",
+      "Remotive API",
+      "Arbeitnow API",
+      "Render"
+    ],
+    "highlights": [
+      "Junior-first job search and ranking",
+      "Filter by skills, level, location, and remote eligibility",
+      "Merge duplicate jobs from two public sources",
+      "Careful listing freshness and expiry checks"
+    ],
+    "github": "https://github.com/csakib049/CareerLens",
+    "live": "https://careerlens-frontend-o1an.onrender.com/",
+    "order": 2
+  },
+  {
     "_id": "6a60f827ec043584a470c910",
     "title": "Medusa AI",
-    "description": "Medusa AI is a code explanation tool that helps you understand code in any programming language. Paste your code, select the language, and get a detailed breakdown.",
+    "description": "An AI-powered code explainer that turns snippets into clear, step-by-step explanations across 16 programming languages.",
     "image": "/uploads/1784739879431-705802578.webp",
+    "media": [
+      {
+        "type": "image",
+        "src": "/uploads/1784739879431-705802578.webp",
+        "alt": "Medusa AI code explanation interface"
+      },
+      {
+        "type": "image",
+        "src": "/medusa-ai-explanation.png",
+        "alt": "Medusa AI explaining a JavaScript function with highlighted code and a step-by-step breakdown"
+      },
+      {
+        "type": "image",
+        "src": "/medusa-ai-settings.png",
+        "alt": "Medusa AI settings showing theme choices, display controls, and history options"
+      }
+    ],
     "tags": [
-      "[]"
+      "React 19",
+      "Tailwind CSS 4",
+      "Express.js",
+      "Nebius AI",
+      "OpenAI SDK",
+      "Markdown",
+      "Syntax Highlighting"
+    ],
+    "highlights": [
+      "Explain code in 16 programming languages",
+      "Readable Markdown explanations with syntax-highlighted examples",
+      "Seven themes, animated background toggle, and light/dark code editor",
+      "Review, delete, and export explanation history as Markdown"
     ],
     "github": "https://github.com/csakib049/Medusa-AI.git",
     "live": "https://medusa-ai-front.onrender.com/",
-    "order": 0,
+    "order": 3,
     "createdAt": "2026-07-22T17:04:39.437Z",
     "updatedAt": "2026-07-22T17:04:39.437Z",
-    "__v": 0
-  },
-  {
-    "_id": "6a60f89fec043584a470c921",
-    "title": "Nutrinova",
-    "description": "AI-Assisted Diet Tracker & Meal Planner — a full-stack MERN application.",
-    "image": "/uploads/1784739999551-318637202.webp",
-    "tags": [
-      "[]"
-    ],
-    "github": "https://github.com/csakib049/NutriNova-.git",
-    "live": "https://nutrinova-frontend.onrender.com/",
-    "order": 0,
-    "createdAt": "2026-07-22T17:06:39.553Z",
-    "updatedAt": "2026-07-22T17:06:39.553Z",
     "__v": 0
   }
 ]
